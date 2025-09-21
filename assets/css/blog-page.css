@@ -4,6 +4,10 @@
   box-sizing: border-box;
 }
 
+body {
+  font-family: system-ui;
+}
+
 /* .macbook {
   background-image: url('/assets/img/laptop.jpg');
   background-repeat: no-repeat;
@@ -21,7 +25,6 @@
 }
 
 .container h1 {
-  font-family: Arial, Helvetica, sans-serif;
   font-size: 40px;
   font-weight: 700;
   width: 824px;
@@ -35,7 +38,6 @@
 }
 
 .container .writer-info {
-  font-family: Arial, Helvetica, sans-serif;
   font-size: 14px;
   font-weight: 400;
   width: 223px;
@@ -54,7 +56,6 @@
 }
 
 .container .write {
-  font-family: Arial, Helvetica, sans-serif;
   font-size: 16px;
   width: 1440px;
   height: 384px;
@@ -65,7 +66,6 @@
 }
 
 .container .zip h6 {
-  font-family: Arial, Helvetica, sans-serif;
   font-size: 20px;
   margin-bottom: 16px;
   line-height: 28px;
@@ -74,12 +74,31 @@
 .container .zip p {
   width: 546;
   height: 392px;
-  font-family: Arial, Helvetica, sans-serif;
   line-height: 28px;
 }
 
 .container .soz-background {
-  width: 110px;
+  width: 1110px;
   height: 347px;
-  background-color: lightgray;
+  /* background-color: lightgray; */
+  background-image: url('/assets/img/background.png');
+}
+
+.container .soz-background p {
+  font-size: 30px;
+  font-weight: 700;
+  line-height: 37px;
+  text-align: center;
+  padding-top: 96px;
+  padding-left: 126px;
+}
+
+.container .soz-background .author {
+  padding-top: 53px;
+}
+
+.container .soz-background .author-name {
+  font-size: 20px;
+  font-weight: 700;
+  line-height: 30px;
 }
